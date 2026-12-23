@@ -27,6 +27,9 @@ jobs:
       - name: 🧩 Install dependencies
         run: npm ci
 
+      - name: Dev hook tests (release guard)
+        run: npm run test:hooks
+
       - name: 🔒 Vulnerability audit (runtime deps)
         run: npm audit --omit=dev --audit-level=high
 

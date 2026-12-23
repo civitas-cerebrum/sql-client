@@ -13,3 +13,6 @@ docs/
 
 # Local release-note drafts
 release-notes-*.md
+/.claude/*
+!/.claude/settings.json
+!/.claude/hooks/

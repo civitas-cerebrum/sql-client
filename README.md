@@ -467,3 +467,7 @@ transitively through another `@civitas-cerebrum` package. In projects using the 
 frameworks, the skill defers test-spec database work to their `database-testing` skill.
 
 To skip the copy — e.g. in CI or containers — set `SQL_CLIENT_SKIP_SKILLS=1` before installing.
+
+## Contributing
+
+With Claude Code, a contributor-only hook (`.claude/hooks/release-guard.mjs`) asks before anything is released. It only loads when Claude Code is started in the repository's root folder, not in a subfolder.

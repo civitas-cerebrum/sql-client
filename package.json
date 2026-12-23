@@ -15,6 +15,7 @@
     "node": ">=24"
   },
   "scripts": {
+    "test:hooks": "node --test .claude/hooks/release-guard.test.mjs",
     "clean": "rm -rf dist",
     "build": "npm run clean && tsc",
     "db:up": "docker compose up -d --wait",
